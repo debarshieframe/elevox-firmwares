@@ -1,0 +1,16 @@
+#pragma once
+// Copy to config.local.h; it is ignored by Git. Empty SSID = hotspot only.
+#define SBOX_WIFI_SSID ""
+#define SBOX_WIFI_PASSWORD ""
+#define SBOX_DEVICE_ID "SBOX-2026-6265"
+// Pin overrides for your ESP32 wiring (defaults in config.h):
+// #define HOOK_A_PIN_CFG 12
+// #define HOOK_B_PIN_CFG 14
+// #define BUCKLE1_PIN 13
+// #define BUCKLE2_PIN 16
+// #define BUCKLE3_PIN 27
+// #define LED_PIN 2
+// #define LED_ACTIVE_HIGH 1
+// #define BUZZER_PIN 25
+// #define BATT_PIN 34
+// #define BATT_DIVIDER 2.0f

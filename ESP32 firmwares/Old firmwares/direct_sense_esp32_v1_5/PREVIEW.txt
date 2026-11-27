@@ -1,0 +1,66 @@
+Direct Sense ESP32 v1.5 — local page preview (no flash)
+=======================================================
+
+What this is
+------------
+direct_sense_preview.py extracts the web page from direct_sense_esp32_v1_5.ino
+and serves it on your PC with fake live sensor data. You can use the UI
+(baseline, settings, charts, network panel) without flashing the ESP32.
+
+The mock loops forever until you stop it. CH0 periodically goes into CONTACT
+so you can try baseline, contact tags, PASSIVE mode and the NETWORK panel.
+
+
+Quick start (double-click)
+--------------------------
+  launch_preview.bat   Start the server (if needed) and open the page in your browser
+  start_preview.bat    Start the server only (new console window)
+  stop_preview.bat     Stop the local server
+  end_preview.bat      Same as stop_preview.bat
+
+
+URL
+---
+  http://127.0.0.1:8765/
+
+
+Command line
+------------
+From this folder (direct_sense_esp32_v1_5):
+
+  start_preview.bat
+  launch_preview.bat
+  stop_preview.bat
+  end_preview.bat
+
+Or run Python directly:
+
+  python direct_sense_preview.py
+
+Then open http://127.0.0.1:8765/ in a browser.
+Stop with Ctrl+C in that console, or run stop_preview.bat / end_preview.bat.
+
+
+Requirements
+------------
+  - Python 3 on PATH (command: python)
+  - direct_sense_esp32_v1_5.ino in this same folder (HTML is read from it)
+
+
+Files
+-----
+  direct_sense_preview.py   Mock HTTP server
+  start_preview.bat         Start server
+  launch_preview.bat        Start + open browser
+  stop_preview.bat          Stop server
+  end_preview.bat           Stop server (alias)
+  .preview.pid              Written while running (safe to delete after stop)
+
+
+Notes
+-----
+  - This is not the real device. Readings are synthetic.
+  - Firmware OTA (/update) is not mocked.
+  - If the page is offline, run start_preview.bat or launch_preview.bat again.
+  - If port 8765 is busy, stop whatever is using it, or edit PORT in the .bat
+    files and HOST/PORT in direct_sense_preview.py to match.

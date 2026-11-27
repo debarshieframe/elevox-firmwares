@@ -1,0 +1,16 @@
+#pragma once
+// Copy to config.local.h; it is ignored by Git. Empty SSID = hotspot only.
+#define SBOX_WIFI_SSID ""
+#define SBOX_WIFI_PASSWORD ""
+#define SBOX_DEVICE_ID "SBOX-2026-6265"
+// 0: currently working Elevox circuit. 1: supplied MKIII schematic pin map.
+#define SBOX_SCHEMATIC_PINOUT 0
+// 1 = bench measurement mode (buzzer quiet, fast Serial log). Must be 0 for real use.
+#define SBOX_BENCH_MODE 0
+// Resistor on lanyard input 1..4 (ohms), capacitor on every input (pF), and the HOOKED drop limit (%).
+#define SBOX_LANYARD_R0_OHM 10000UL
+#define SBOX_LANYARD_R1_OHM 22000UL
+#define SBOX_LANYARD_R2_OHM 47000UL
+#define SBOX_LANYARD_R3_OHM 220000UL
+#define SBOX_LANYARD_CAP_PF 200
+#define SBOX_LANYARD_DROP_PCT 30
